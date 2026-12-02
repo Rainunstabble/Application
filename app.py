@@ -12,9 +12,7 @@ study_hours = st.number_input(
     "Self Study Daily",
     min_value=0.0,
     max_value=11.0,
-    value=5.0git add app.py
-git commit -m "Fix number input types"
-git push origin main
+    value=5.0
 )
 
 tuition_monthly = st.number_input(
